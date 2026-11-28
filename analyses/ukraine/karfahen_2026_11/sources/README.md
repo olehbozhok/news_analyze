@@ -27,6 +27,10 @@
 | [`url_check_researcher_tsk_followup_raw.txt`](url_check_researcher_tsk_followup_raw.txt) | Журнал URL Researcher до доповнення про реакції 19–20.11 (web_extractor, browsermcp для t.me і Facebook, WebSearch; chrome_* недоступні; komersant.ua — 403/Cloudflare), 20.11.2026 | Researcher |
 | [`research_brief_tsk_followup.md`](research_brief_tsk_followup.md) | Research brief до доповнення 7.12 `01` (20.11.2026): що нове (SC-146–SC-172), перетини з 7.10–7.11 і `02`, статуси карток, персони, прогалини (Комерсант 403, протокол і лист не опубліковані, розбіжності дат листа і 5/7), контрсвідчення, метод і обмеження | Researcher |
 | [`writer_news_check_2026_11_20_raw.md`](writer_news_check_2026_11_20_raw.md) | Журнал фінального пошуку новин за 30 днів до 20.11.2026 (Writer, перед здачею 7.12) | Writer |
+| [`research_brief_713.md`](research_brief_713.md) | Research brief до доповнення 7.13 `01` (25.11.2026): оприлюднення НАБУ/САП 24.11, версії Дуки і Гончаренка, №16220, відповідь ДБР, підозра ДЗНД, ТСК 23/25.11 (SC-175–SC-209) |
+| [`agent_researcher_713_raw.md`](agent_researcher_713_raw.md) | Сирі нотатки Researcher до доповнення 7.13 `01` (20–25.11.2026) |
+| [`url_check_researcher_713_raw.txt`](url_check_researcher_713_raw.txt) | Журнал URL Researcher до доповнення 7.13 `01` (BMCP, web_extractor) |
+| [`writer_news_check_2026_11_25_raw.md`](writer_news_check_2026_11_25_raw.md) | Журнал фінального пошуку новин перед здачею 7.13 `01` (Writer, 25.11.2026; web_extractor, WebSearch; нових карток не додано) |
 | [`url_check_editor_0711_0712_20_11_raw.txt`](url_check_editor_0711_0712_20_11_raw.txt) | Журнал URL Editor (виправлення 711-1…712-5: GORDON 14.09 для SC-174, hromadske 274719 — звірка 18:00/18:24, СІ 20.11 — ім'я Кулініча; web_extractor), 20.11.2026 | Editor |
 | [`verification_01_karfahen.md`](verification_01_karfahen.md) | Звіт Verifier: PASS (після 1 CRITICAL, 5 MAJOR, 18 MINOR і трьох кіл виправлень); addendum Editor 07.11.2026 — виправлення за розбіжностями з `02` (D1–D15); targeted addendum Verifier 07.11.2026 — PASS WITH CORRECTIONS (v1–v10 MINOR, виправлено); addendum 5 14.11.2026 — перевірка доповнення 7.9 (картки SC-92–SC-96): PASS WITH CORRECTIONS, MINOR K3–K4 виправлено Editor 14.11.2026 | — |
 | [`url_check_editor_karfahen_2026_11_07_raw.txt`](url_check_editor_karfahen_2026_11_07_raw.txt) | Журнал URL Editor, 07.11.2026 (404 ОГП, Telegram ОГП/ВАКС, пошук новин; v1–v10: Інтерфакс, LB.ua, «Факти»; a1–a4: LB.ua, TI Ukraine, УП, Радіо Свобода, ZN.UA) | — |
@@ -75,3 +79,12 @@
 - Медійні джерела — лише з посиланням на конкретну публікацію і дату.
 - Сирі нотатки не цитуються у фінальному тексті.
 - `rozsliduvach.info` заблокований DDoS-Guard; його твердження не використані як єдине джерело.
+
+## Файли циклу 7.13–7.14 (25–28.11.2026)
+
+| Файл | Зміст | Роль |
+|---|---|---|
+| [`url_check_verifier_713_raw.txt`](url_check_verifier_713_raw.txt) | Журнал URL targeted verification 7.13 (28.11.2026; ~45 записів, ЄДРСР з контролем) | Verifier |
+| [`url_check_editor_714_28_11_raw.txt`](url_check_editor_714_28_11_raw.txt) | Журнал URL Editor: доповнення 7.14 і виправлення K13 (28.11.2026) | Editor |
+| [`url_check_verifier_recheck_714_raw.txt`](url_check_verifier_recheck_714_raw.txt) | Журнал URL targeted re-check K13+7.14 (28.11.2026; ЄДРСР — 6 формул по справі 991/13381/26) | Verifier |
+| [`url_check_verifier_addendum_rc14_raw.txt`](url_check_verifier_addendum_rc14_raw.txt) | Журнал URL targeted addendum RC14 (28.11.2026) | Verifier |

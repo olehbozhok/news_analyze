@@ -1,0 +1,38 @@
+# Журнал URL Verifier — 07, епізод 5 (targeted verification 25.11.2026)
+# Інструменти: chrome_* у середовищі відсутні (ToolSearch "chrome_" -> 0); роль Chrome — browsermcp (Chrome користувача).
+# WE = mcp__web_extractor (find_in_page / check_urls / fetch_page); BM = mcp__browsermcp__browser; WS = WebSearch.
+# Формат: URL | інструмент | результат
+
+https://www.dw.com/uk/ombudsman-lubinec-pro-mobilizaciu-ta-obmin-polonenimi/a-80002701 | WE find_in_page fresh (18 344 симв., JSON-LD 2026-11-21T10:15:47Z) + BM | цитата SC-34 — verbatim; SC-37 питання і «Яскраві приклади…» — verbatim; SC-38 «більше ніж 60…», «не можна казати, що вся система…» — verbatim; BM: автор «Ганна Соколова-Стех», фото «Сутички в селі Петропавлівська Борщагівка під Києвом, 2 листопада 2026 року»
+https://p.dw.com/p/5PgM9 | WE check_urls | 200 -> редирект на a-80002701
+https://www.youtube.com/watch?v=7Lu-qm1FgjA | WE check_urls | 200; published 2026-11-20T09:00:09-08:00 (meta); тіло thin
+D:\news\transcripts\7Lu-qm1FgjA\transcript.md | локально (grep) | [00:11:47]–[00:12:15] «…знаки розпізнавання. Не може / такого бути» (auto_subs)
+D:\news\transcripts\whisper\7Lu-qm1FgjA\transcript.md | локально (grep) | [00:12:13] «знаки розпізнавання. Не може такого бути.»; [00:12:29] «ніж 60 кримінальних проваджень»; кліп не прослуховувався (ASR -> статус не підвищено)
+https://t.me/s/dmytro_lubinetzs/13055 | WE find_in_page static | «Без балаклав, з увімкненими бодікамерами…» — verbatim
+https://t.me/s/dmytro_lubinetzs/13093 | WE find_in_page static | «людина у балаклаві без будь-яких розпізнавальних знаків» — verbatim
+https://t.me/s/dmytro_lubinetzs/13080 | WE find_in_page static | «у Чернівцях, Одесі та на Закарпатті вже повідомили про підозру» — verbatim
+https://t.me/s/dmytro_lubinetzs?q=запевняли | BM | 1 пост: dmytro_lubinetzs/11811
+https://t.me/s/dmytro_lubinetzs/11811 | BM (eval) | datetime 2026-06-01T10:13:02+00:00; «Хоча мене запевняли…»; «То де виконання наказу Міністерства оборони?!» — первинний пост для SC-52 (E5-1, E5-5)
+https://www.pravda.com.ua/news/2026/05/09/8033978/ | WE check_urls + find_in_page | 200; цитата SC-42 verbatim
+https://www.radiosvoboda.org/a/lubinets-poloneni-tck-mobilizaciya/33777404.html | WE check_urls static 403 (антибот); find_in_page render=browser | цитата SC-43 verbatim
+https://novyny.live/tck-uk/lubinets-otrimano-ponad-5800-skarg-na-diyi-ttsk-za-2026-rik-348086.html | WE | 200; «Тільки за вересень… 20 кримінальних проваджень» verbatim
+https://www.unian.ua/society/mobilizaciya-v-ukrajini-istomin-poyasniv-chi-ye-balaklavi-na-pracivnikah-tck-porushennyam-13297053.html | WE | 200; «наказом Міноборони №606», «в наказі заборони носити балаклави не існує» — verbatim
+https://novyny.live/tck-uk/ne-maiut-prava-u-ttsk-nazvali-zaboronu-dlia-predstavnikiv-grup-opovishchennia-326911.html | WE | 200; цитата SC-48 verbatim (переказ; див. стенограму)
+https://tsn.ua/ukrayina/balaklavy-zalyshylysia-rezultatu-nema-lubinets-roznis-novu-reformu-mobilizatsiyi-3096410.html | WE check_urls | 200 (01.06.2026 16:45)
+https://ua.news/ua/ukraine/boiatsia-za-sebe-ta-svoyi-rodini-moisiuk-rozkriv-chomu-pratsivniki-ttsk-masovo-ignoruiut-zaboronu-na-balaklavi | WE fetch fresh + find_in_page | 200; 9 448 симв.; цитати SC-50/51 verbatim; посада «колишній заступник міністра оборони»; рік наказу НЕ вказано («ще у лютому-березні»); підзаголовок «Таємний наказ Умєрова: воєнкоми офіційно наплювали на розпорядження міністра» (E5-2)
+https://mod.gov.ua/news/general-lejtenanta-yevgena-mojsyuka-priznacheno-zastupnikom-ministra-oboroni-ukrayini | WE find_in_page | 07.02.2025: КМУ за поданням Умєрова призначив Мойсюка заступником міністра; зона — «розвиток та генерація Сил оборони, включаючи… мобілізаційні процеси» (E5-3)
+https://armyinform.com.ua/2026/05/20/uryad-zvilnyv-dvoh-zastupnykiv-ministra-oborony-ukrayiny/ | WE find_in_page | 20.05.2026 звільнено з посади заступника міністра оборони Мойсюка (E5-3)
+https://www.rada.gov.ua/uploads/documents/76903.pdf | WE static (PDF, 127 789 симв.) | Стенограма ТСК 15.05.2026; «Тимчасово виконуючий обов'язки заступника начальника Київського міського ТЦК та СП – Кравченко Валерій Вікторович»; «Чи допускається використання балаклав працівниками ТЦК? — КРАВЧЕНКО В.В. Ні.» (E5-1, E5-4)
+https://www.rada.gov.ua/uploads/documents/77089.pdf | WE static (PDF, 244 067 симв.) | Стенограма ТСК 12.06.2026; Гончаренко: «відповідно до наказу міністра оборони, не використовували маски, балаклави»; Чабан В.І. (заступник начальника Одеського ОТЦК з психологічної підтримки персоналу): «Є наказ головнокомандуючого, чітко вказано заборона масок, балаклав, тактичних окуляр» (E5-1)
+https://www.rada.gov.ua/uploads/documents/76864.pdf | WE static | «балаклав» 0
+https://www.rada.gov.ua/uploads/documents/76862.pdf | WE static | «балаклав» 0
+https://www.rada.gov.ua/uploads/documents/77088.pdf | WE static | 10.06.2026 (відкриття засідання, 1 692 симв.), «балаклав» 0
+https://www.rada.gov.ua/uploads/documents/77093.pdf | WE static | «Мойсюк» 0
+https://www.rada.gov.ua/uploads/documents/77094.pdf | WE static | «Мойсюк» 0
+https://www.rada.gov.ua/uploads/documents/77086.pdf | WE static | «балаклав» 0
+https://www.rada.gov.ua/uploads/documents/76920.pdf | WE static | «балаклав» 0
+https://www.rada.gov.ua/uploads/documents/76976.pdf | WE | 404
+# Стенограму засідання ТСК з виступом Мойсюка (між 20.05 і 09.06.2026) не знайдено — SC-50/51 лишаються ВТОРИННЕ.
+https://zakon.rada.gov.ua/laws/show/560-2024-%D0%BF/print | BM (eval innerText) | 225 242 симв.; «балаклав» 0, «шеврон» 0, «розпізнав» 0, «обличч» 0; п. 54 знайдено; кінець — Порядок (Постанова № 1364) — відтворено SC-44
+WS: «Мойсюк ТСК наказ балаклави заборона заступник міністра оборони»; «Мойсюк призначено заступником міністра оборони звільнено»; «Гончаренко ТСК Мойсюк засідання червень 2026 балаклави наказ міністра»; «стенограма засідання Тимчасової слідчої комісії Мойсюк червня 2026 rada.gov.ua»
+python -I scripts/sc_links.py --check analyses/ukraine/tck_viiskovi_vykradennia | локально | 0 помилок, 0 попереджень

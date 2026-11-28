@@ -1,0 +1,55 @@
+# Журнал Writer — документ 02 (тиск на НАБУ і САП, 28.11.2026)
+
+1. https://www.radiosvoboda.org/a/nabu-sap-sbu-koruptsiya-rozsliduvannya-konflikt-tsk/33907105.html
+   інструмент: web_extractor fetch_page render=static → 403 (ЗАБЛОКОВАНЕ);
+   повторно render=browser | результат: 200 OK — 27.11.2026 16:58 UTC,
+   інтерв'ю Кривоноса (перша частина 5 000 з 10 215 симв.) → SC-01, SC-02 | 28.11.2026
+2. https://antac.org.ua/news/pecherskij-sud-skasuvav-pidozru-detektivu-nabu-u-spravi-pro-nibito-nedostovirne-deklaruvannya/
+   інструмент: web_extractor render=static | результат: 200 OK, ЦПК 25.11.2026,
+   повний текст → SC-03 | 28.11.2026
+3. https://www.pravda.com.ua/news/2026/11/25/8064656/
+   інструмент: web_extractor render=static | результат: 200 OK, УП 25.11 18:24,
+   повний текст → SC-04 | 28.11.2026
+4. https://reyestr.court.gov.ua/ (пошук «Тєбєкін», сортування за датою спаданням)
+   інструмент: browsermcp (Chrome, форма пошуку) | результат: «знайдено
+   документів: 46», найновіший 10.11.2022 (991/4846/22, ВАКС); рішення
+   25.11.2026 не знайдено → SC-05 | 28.11.2026
+5. https://www.bbc.com/ukrainian/articles/cqlykrn3g3dro
+   інструмент: web_extractor find_in_page (render=static, «САП») | результат:
+   200 OK — 26.11.2026 22:00 UTC, питання Рейнсфорд і відповідь Зеленського
+   дослівно → SC-06 | 28.11.2026
+6. https://www.youtube.com/watch?v=51kEIAq47hw
+   інструмент: yt2text (auto_subs, uk; локальний ASR D:\news\transcripts\51kEIAq47hw\) |
+   результат: «Хто знищує НАБУ і САП?… | Ткач», канал «Ukrainska Pravda»,
+   upload 24.11.2026, 1:45:22 → SC-07 (ДОСТУПНЕ) | 28.11.2026
+7. https://nv.ua/ukr/ukraine/events/duka-peremikaye-uvagu-na-malyuka-mizh-sbu-ta-nabu-posilyuyetsya-protistoyannya-zabelina-novini-ukrajini-50661072.html
+   інструмент: web_extractor render=static | результат: 200 OK (редірект з
+   дукa-peremikaye…50661072), 21.11.2026 02:32, видимий текст 1 691 симв.
+   (далі пейвол) → SC-08 | 28.11.2026
+8. https://nv.ua/ukr/ukraine/politics/sprava-karfagen-sergiy-duka-zayaviv-pro-vkazivku-ne-rozsliduvati-korupciyu-nabu-50660320.html
+   інструмент: web_extractor render=static | результат: 200 OK (редірект з
+   malyuk-dav-vkazivku…50660320), 18.11.2026 15:34, повний текст → SC-09 | 28.11.2026
+9. https://youtu.be/Scd6zwHuADQ
+   інструмент: yt2text (auto_subs, uk; D:\news\transcripts\Scd6zwHuADQ\) |
+   результат: «Є питання» 27.11.2026, гість М. Богуславець («Межа») → SC-10 | 28.11.2026
+10. https://youtu.be/GMCM6N-XBgs
+    інструмент: yt2text (auto_subs, uk; D:\news\transcripts\GMCM6N-XBgs\) |
+    результат: «Є питання» 26.11.2026 → SC-11 | 28.11.2026
+11. https://www.youtube.com/watch?v=51kEIAq47hw — раніше (мета): відео Клименка
+    у Ткача знайдено за посиланням з ЦПК-статті [SC-03]; канал — за метаданими
+    yt-dlp «Ukrainska Pravda» | 28.11.2026
+
+Негативи/блокування:
+- https://antikor.info/articles/877936 — 403 static і render=browser
+  (антибот, ЗАБЛОКОВАНЕ обома шляхами) — теза з тг-переказу лишається
+  НЕПІДТВЕРДЖЕНОЮ [SC-08] | 28.11.2026
+- https://fakty.ua/483078-sudya-kotorogo-smi-svyazyvayut-s-tatarovym-… — 403
+  static і browser (ЗАБЛОКОВАНЕ); деталі про суддю (Хайнацький, «пов'язують з
+  Татаровим» — за пошуковою видачею) у документ НЕ переносилися | 28.11.2026
+- Пошук КС-подання (WebSearch «46 нардепів Конституційний Суд стаття 209») —
+  лише FB-пости (Зубко, Скаржановський, «Межі») і сторінка документів КСУ
+  (ccu.gov.ua/docs/9?page=4, не відкрита); дата у видачі розходиться
+  (12.11.2026 vs «2025» — ймовірна помилка агрегатора) — деталі
+  НЕПІДТВЕРДЖЕНІ [SC-10] | 28.11.2026
+- УП-стаття про Тєбєкіна вказує джерелом ЦПК — antac URL відкрито (п. 2);
+  Інтерфакс/ранні перекази 25.11 не шукалися (достатньо двох носіїв) | 28.11.2026

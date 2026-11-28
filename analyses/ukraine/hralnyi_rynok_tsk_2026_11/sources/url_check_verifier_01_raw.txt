@@ -1,0 +1,120 @@
+# url_check_verifier_01_raw.txt — журнал перевірки Verifier: 01_hralnyi_rynok_tsk.md
+# Дата: 28.11.2026. Тема: analyses/ukraine/hralnyi_rynok_tsk_2026_11/. Гілка wt/hralnyi.
+# Інструменти: mcp web_extractor (check_urls / find_in_page / fetch_page; render=static перший,
+#   при блокуванні повтор render=browser), browsermcp (спільний Chrome користувача) для
+#   zakon.rada (429), old.gp.gov.ua (завантаження звітів), lb.ua (challenge не пройшов);
+#   WebFetch (zakon.rada — 429); WebSearch (news-check). chrome_* у сесії недоступні.
+# Локальні: транскрипт D:\news\transcripts\hRU2BOrZYUE\transcript.md (python -I, скрипти D:\tmp\verify_asr*.py),
+#   звіти ОГП (python -I, zipfile; копії в D:\tmp\gp_*.xlsx), scripts/sc_links.py --check.
+# Формат: URL/запит | інструмент | результат | картки
+
+== check_urls, пакет 1 (web_extractor, static; усі 200 ok) ==
+https://t.me/truexanewsua/149274?embed=1 | web_extractor check_urls | 200, 1018 симв. | SC-01
+https://t.me/getmantsevdanil/13635?embed=1 | web_extractor check_urls | 200, 878 | SC-09
+https://t.me/getmantsevdanil/13657?embed=1 | web_extractor check_urls | 200, 2207 | SC-57
+https://t.me/truexanewsua/146169?embed=1 | web_extractor check_urls | 200, 1021 | SC-02
+https://t.me/getmantsevdanil/13634?embed=1 | web_extractor check_urls | 200, thin 597 | SC-03
+https://t.me/getmantsevdanil/13603?embed=1 | web_extractor check_urls | 200, 1773 | SC-23
+https://t.me/getmantsevdanil/13629?embed=1 | web_extractor check_urls | 200, 1056 | SC-36
+https://t.me/getmantsevdanil/13630?embed=1 | web_extractor check_urls | 200, thin 390 | SC-14
+https://t.me/getmantsevdanil/13631?embed=1 | web_extractor check_urls | 200, thin 421 | SC-38
+https://t.me/getmantsevdanil/13633?embed=1 | web_extractor check_urls | 200, 1040 | SC-40
+https://t.me/getmantsevdanil/13637?embed=1 | web_extractor check_urls | 200, 2082 | SC-22
+https://www.youtube.com/watch?v=hRU2BOrZYUE | web_extractor check_urls | 200, 4835 (назва, опис, канал UCBXQZwmjzCWTqR9JPnhJgjQ) | SC-08
+https://podrobnosti.ua/2522600-…-2.html | web_extractor check_urls | 200, 2026-11-19 | SC-31
+https://www.unian.ua/economics/other/…13388994.html | web_extractor check_urls | 200, 2026-05-21 | SC-32
+https://epravda.com.ua/biznes/rada-shvalila-…-820251/ | web_extractor check_urls | 200, 2026-04-09 | SC-07
+https://epravda.com.ua/biznes/polovinu-vitrat-…-826608/ | web_extractor check_urls | 200, 2026-10-15 | SC-16
+https://epravda.com.ua/experts/yak-zberegti-…-826379/ | web_extractor check_urls | 200, 2026-10-09 | SC-17, SC-18
+
+== check_urls, пакет 2 (web_extractor, static; 18 ok, 1 blocked) ==
+https://www.kantar.com/ua/inspiration/life-sciences/assessment-of-illegal-gambling-in-ukraine | web_extractor | 200 | SC-15
+https://interfax.com.ua/news/general/1138878.html | web_extractor | 200, 2026-01-23 | SC-19
+https://interfax.com.ua/news/general/1147759.html | web_extractor | 200, 2026-02-26 | SC-48
+https://www.finclub.net/news/…hralnomu-biznesi.html | web_extractor | 200, 2025-09-09 | SC-21
+https://dev.ua/news/playcity-sites-1795180523 | web_extractor | 200, 2026-11-20 | SC-35
+https://finance.obozrevatel.com/ukr/…-20-11-2026.html | web_extractor | 200, 2026-11-20 | SC-37
+https://esbu.gov.ua/en/persons/buzdyhan-pavlo | web_extractor | 200 | SC-42
+https://forbes.ua/news/persa-zastupnicia-…-42139 | web_extractor | 200, 2026-09-17 | SC-44
+https://forbes.ua/company/15-25-mln-za-trukhu-…-39650 | web_extractor | 200, 2026-06-16 | SC-49
+https://detector.media/infospace/article/250531/… | web_extractor | 200, 2026-06-16 | SC-50
+https://forbes.ua/news/telegram-kanal-trukha-…-31559 | web_extractor | 200, 2025-07-25 | SC-51
+https://forbes.ua/news/playcity-ostrafuvalo-…-43260 | web_extractor | 200, 2026-10-26 | SC-52
+https://www.kyivpost.com/uk/amp/post/80694 | web_extractor | 200, 2026-07-20 | SC-53
+https://lb.ua/economics/2026/04/22/734135_playcity_anulyuvalo_litsenziyu.html | web_extractor | 403 blocked (browser теж) | SC-54
+https://minfin.com.ua/ua/2026/11/23/186257383/ | web_extractor | 200 | SC-55
+https://reyestr.court.gov.ua/Review/128924831 | web_extractor | 200, 37 122 симв. | SC-26
+https://reyestr.court.gov.ua/Review/136683313 | web_extractor | 200, 59 456 симв. | SC-56
+https://www.ugame.in.ua/analytics/beb-vidkryla-… | web_extractor | 200, 2025-10-13 | SC-33
+https://www.ukrinform.ua/rubric-society/4116078-… | web_extractor | 200, 2026-04-24 | SC-34
+
+== find_in_page / fetch_page (звірка змісту, web_extractor) ==
+t.me/truexanewsua/149274?embed=1 | fetch_page static | повний текст поста; дослівно «частину схеми», «60 млрд грн на рік», «удвічі менші суми»; ВИЯВЛЕНО гіперпосилання «Гетманцев» → t.me/getmantsevdanil/13634 (E-1); Nov 21 at 19:27; відео 1:59 | SC-01
+t.me/getmantsevdanil/13635?embed=1 | find_in_page static «73 млрд» | дослівно: 31 млрд/півріччя, 73 млрд РРО, 3,9%/55,9%, «щонайменше 20 млрд», «ще 40 млрд», «чим треба закривати очі», «Корупціонери вони і в Португалії» | SC-09
+t.me/getmantsevdanil/13657?embed=1 | find_in_page static «За нашими оцінками» | дослівно; «за півріччя… 31… 73… щонайменше 20 млрд… може коштувати… близько 40 млрд» | SC-57
+t.me/truexanewsua/146169?embed=1 | find_in_page static «60 млрд» | дослівно (Kantar 55,4%, ~60 млрд сегмент, до 20 млрд втрат) | SC-02
+t.me/getmantsevdanil/13634?embed=1 | fetch_page static | повний текст; «повна сліпота», «20 тисяч гривень ПДВ», «Навіщо державі такі правоохоронці та фіскали?»; 20/40/60 млрд і «схема» відсутні; Nov 19 at 11:42; відео 6:11 | SC-03
+t.me/getmantsevdanil/13603?embed=1 | find_in_page static «чотирьох кримінальних справах» | дослівно | SC-23
+t.me/getmantsevdanil/13637?embed=1 | find_in_page static «190 млрд» | дослівно («оборот… 160 млрд… Близько 55% або майже 190 млрд») | SC-22
+t.me/getmantsevdanil/13630?embed=1 | fetch_page static | дослівно («за розрахунками Kantar… може орієнтовно сягати 40 мільярдів гривень»); Nov 19 at 09:32 | SC-14
+t.me/getmantsevdanil/13631?embed=1 | fetch_page static | дослівно («– Жодного!»); Nov 19 at 09:45 | SC-38
+t.me/getmantsevdanil/13629?embed=1 | find_in_page «Кюрасао» + fetch_page static | дослівно; блокування 104/175, 123/198, 92/155; «механізм швидкого блокування досі не запрацював» | SC-36
+t.me/getmantsevdanil/13633?embed=1 | find_in_page static «4 грудня» | дослівно; «81% отриманих коштів виплатив гравцям» | SC-40
+t.me/truexanewsua/149361?embed=1 | fetch_page static | дослівно («готує атаку на Труху», «спільна слідча група… НАБУ та БЕБ», «оптимізацію оподаткування через ФОПів»); Nov 23 at 12:50 | SC-59
+podrobnosti.ua/2522600-… | find_in_page static «141 правопорушення» | дослівно; гіперпосилання «погіршились» → unian 13528728 | SC-31 (E-6)
+www.unian.ua/…/…13528728.html | fetch_page static | 14.10.2026; дослівно той самий абзац 141/42/2/0; «Видання… проаналізувало офіційну звітність ОГП за січень–вересень 2026» + посилання на thepublic.info | SC-31 (E-6)
+www.unian.ua/…/…13388994.html | find_in_page static «4 обвинувальні акти» | дослівно; «Про це повідомляє ThePublic»; «За даними звітів, оприлюднених на сайті ОГП»; 10 актів щодо 16 осіб (2025) | SC-32
+thepublic.info/news/minus-30-…-9-misiaciv-roboti | fetch_page static | 14.10.2026, Кіра Аронова; «форма № 1-СЛ та Єдиний звіт… за перші дев'ять місяців 2025 і 2026»; ст. 203-2: «з 42 до 141… підозрою стало 2 замість 3, а до суду не направлено жодного»; посилання gp.gov.ua/ua/posts/statistika | SC-31 (E-3, E-6)
+thepublic.info/news/na-tli-zrostannia-…-bilse-niz-udvici | fetch_page static | 21.05.2026; «4 обвинувальні акти» січ-квіт 2026, 10/16 осіб 2025; звіт ОГП (посилання gp.gov.ua byuro-ekonomichnoyi-bezpeki-ukrayini-2); KANTAR 52,1→56,7%, 61,6 млрд | SC-32
+www.kantar.com/ua/… | find_in_page static «55.4%» | дослівно; замовник АУОГБ | SC-15
+epravda.com.ua/…826608/ | find_in_page static «до 20 млрд» | дослівно | SC-16
+epravda.com.ua/…826379/ | find_in_page static «6,36 млрд» | дослівно (6,36/9,7; 12,7; −27%; «від 12 …») | SC-17
+epravda.com.ua/…820251/ | find_in_page static «211 депутат» | дослівно | SC-07
+interfax.com.ua/news/general/1138878.html | find_in_page static «17,4 млрд» | дослівно | SC-19
+interfax.com.ua/news/general/1147759.html | find_in_page static «процедурною» | дослівно; конкурс УНЛ | SC-48
+censor.net/biz/news/3565036/… | find_in_page render=browser «9,6 млрд» | дослівно; посилання t.me/getmantsevdanil/9777 | SC-20
+www.finclub.net/… | find_in_page static «20,1 млрд» | дослівно; посилання t.me/getmantsevdanil/10034 | SC-21
+dev.ua/news/playcity-sites-1795180523 | find_in_page static «175 заблокованих» | дослівно (104/175, 123/198, 92/155; «вручну перевірили») | SC-35
+reyestr.court.gov.ua/Review/128924831 | find_in_page static «4 495 962 540» + «не є виграшем» | дослівно (п. 15, 66; розбивка 2021/2022/2023; «позитивною різницею між загальною сумою виплати та сумою витрат гравця на поповнення» — E-5) | SC-26
+reyestr.court.gov.ua/Review/136683313 | find_in_page static «пункту 14 статті 9» | дослівно | SC-56
+esbu.gov.ua/en/persons/buzdyhan-pavlo | find_in_page static «Deputy Director» | дослівно | SC-42
+forbes.ua/…42139 | find_in_page static «заяву про звільнення» + «23 червня 2025» | дослівно | SC-44
+forbes.ua/…39650 | find_in_page static «Удянський» | дослівно | SC-49
+detector.media/… | find_in_page static «єдиним власником» | дослівно | SC-50
+forbes.ua/…31559 | find_in_page static «4,8 млн» | дослівно | SC-51
+forbes.ua/…43260 | find_in_page static «по 4,8 млн» | дослівно | SC-52
+www.kyivpost.com/uk/amp/post/80694 | find_in_page «6 668» + fetch_page static | справжній текст: «передало для обмеження доступу 6 668…»; «однієї доби» в окремому абзаці; цитата картки SC-53 НЕ дослівна (E-2) | SC-53
+www.kyivpost.com/uk/post/80694 | fetch_page static | канонічна версія — той самий текст (цитата картки відсутня і тут) | SC-53 (E-2)
+minfin.com.ua/ua/2026/11/23/186257383/ | find_in_page static «позицією народного депутата» | дослівно | SC-55
+www.ugame.in.ua/… | find_in_page static «СПЕЙСИКС» | дослівно; посилання t.me/getmantsevdanil/10226 | SC-33
+www.ukrinform.ua/…4116078 | find_in_page static «5 мільярдів» | дослівно; Кравченко; «За інформацією БЕБ» | SC-34
+finance.obozrevatel.com/… | find_in_page static «Погосян» | дослівно (виписка 05.10.2023; Гранц заперечує) | SC-37
+www.youtube.com/watch?v=hRU2BOrZYUE | find_in_page static «Мінфіну» | опис: «Поставимо ці питання БЕБ, ДПС, НБУ, Мінфіну, ПлейСіті та Мінцифри»; канал «Залізний нардеп» | SC-08
+
+== блоковані / недоступні в сесії Verifier ==
+zakon.rada.gov.ua/laws/show/4850-IX(/print) | browsermcp goto (4 спроби 18:25–18:50) | 429 «Доступ тимчасово обмежено»; WebFetch — 429; web_extractor — 403 | SC-05, SC-06
+zakon.rada.gov.ua/laws/show/2755-17 | не відкривався (той самий антибот) | SC-27, SC-28
+zakon.rada.gov.ua/laws/show/821-2025-р, 973-2026-р, 842-2026-р, 848-2026-р, 1133-2026-п | не відкривалися (той самий антибот) | SC-41, SC-43, SC-45, SC-46, SC-47
+lb.ua/economics/2026/04/22/734135_… | web_extractor static+browser 403; browsermcp goto — «Трохи зачекайте…» (challenge), зміст не витягнуто | SC-54 (E-11)
+— Компенсація: rada.gov.ua/news/razom/272076.html | fetch_page static 200 | пресреліз апарату ВРУ 09.04.2026: голова Железняк, заступниця Радіна, перелік органів п. 1 без ПлейСіті; реєстр. № 15079 | SC-05, SC-06
+
+== ОГП: первинні звіти (browsermcp goto/eval/download з old.gp.gov.ua; curl — Cloudflare) ==
+gp.gov.ua/ua/posts/byuro-ekonomichnoyi-bezpeki-ukrayini-2 | fetch_page static (список звітів) + browsermcp eval (посилання) | звіти 1-СЛ (БЕБ) 2025–2026 | SC-31, SC-32
+old.gp.gov.ua/…file_id=286746 (1-СЛ січ.–квіт. 2026) | browsermcp download → D:\tmp\gp_beb_2026_01-04.xlsx | Форма № 1-СЛ (БЕБ); sheet2, ст. 203-2: 4 обвинувальні акти / 10 осіб / закрито 5 | SC-32
+old.gp.gov.ua/…file_id=294155 (1-СЛ січ.–вер. 2026) | browsermcp download → D:\tmp\gp_beb_2026_01-09.xlsx | sheet2, ст. 203-2: 19 актів / 42 особи / закрито 13 | SC-31 (E-3)
+old.gp.gov.ua/…file_id=295771 (1-СЛ січ.–жовт. 2026) | browsermcp download → D:\tmp\gp_beb_2026_01-10.xlsx | sheet2, ст. 203-2: 19 актів / 42 особи / закрито 14 | SC-31 (E-4)
+gp.gov.ua/ua/posts/pro-zareyestrovani-…-2 | fetch_page static (список) | Єдиний звіт, посилання на файли | SC-31
+old.gp.gov.ua/…file_id=294085 (Єдиний звіт січ.–вер. 2026) | browsermcp download → D:\tmp\gp_yedyny_2026_01-09.xlsx | sheet4 (розд. 3 БЕБ), ст. 203-2: обліковано 141, підозри 2, з обвинувальним актом 0, закрито 1, без рішення 141 | SC-31 (E-3)
+old.gp.gov.ua/…file_id=277614 (Єдиний звіт січ.–вер. 2025) | browsermcp download → D:\tmp\gp_yedyny_2025_01-09.xlsx | sheet4, ст. 203-2: обліковано 42, підозри 3 | SC-31 («42 торік»)
+old.gp.gov.ua/…file_id=295765 (Єдиний звіт січ.–жовт. 2026) | browsermcp download → D:\tmp\gp_yedyny_2026_01-10.xlsx | sheet4, ст. 203-2: обліковано 182, підозри 2, з обвинувальним актом 0 | SC-31 (E-4)
+
+== Локальні перевірки ==
+D:\news\transcripts\hRU2BOrZYUE\transcript.md | python -I (D:\tmp\verify_asr.py, verify_asr2.py) | 10 ASR-карток: усі цитати дослівні; «частина схеми» 0 входжень; «корупціонер» 0; таймкоди збігаються | SC-04, SC-10…SC-13, SC-24, SC-25, SC-29, SC-30, SC-39
+scripts/sc_links.py --check analyses/ukraine/hralnyi_rynok_tsk_2026_11 | python -I | 0 помилок, 0 попереджень | —
+analyses/ukraine/fedorov_minoborony_2026/README.md | grep | «на посаді — 14.01 — 16.07.2026» | п. 36
+persons/ukraine/ (20 slug-ів теми) | ls + вибіркове читання | картки існують, зміст збігається | п. 33
+
+== WebSearch (news-check 28.11.2026) ==
+«Гетманцев гральний ринок ТСК податки листопад 2026» | WebSearch | нового 25–28.11 немає; ThePage — переказ SC-12 | news-check
+«PlayCity ДСОМ БЕБ гральний бізнес 26 27 листопада 2026» | WebSearch | нового немає; Інтерфакс 13.11.2026 (ДСОМ 2 черга, Kitsoft 43,2 млн; позиція Мінцифри, позов Борнякова — E-7) | news-check
+«"Труха" Цивінський БЕБ атака листопад 2026» | WebSearch | точні запити заблоковані фільтром; комбіновані — нового немає | news-check

@@ -1,0 +1,36 @@
+# Журнал Editor — доповнення 7.14 і виправлення K13 (28.11.2026)
+
+1. https://www.radiosvoboda.org/a/news-duka-apelyatsiya-vaks/33906313.html
+   інструмент: web_extractor fetch_page render=static → 403 (ЗАБЛОКОВАНЕ);
+   повторно render=browser | результат: 200 OK — 26.11.2026 12:15 UTC,
+   апеляція Дуки 26.11: перерва до 8.12; Карась — варту/100 млн; Мироненко
+   «65 мільйонів з 1500 людей»; Дука «цирк» + хронологія → SC-210, SC-212 | 28.11.2026
+
+2. https://www.slovoidilo.ua/2026/11/26/novyna/polityka/apelyacziya-spravi-henerala-sbu-duky-sud-oholosyv-tryvalu-perervu
+   інструмент: web_extractor fetch_page render=static | результат: 200 OK —
+   26.11.2026 14:10; перерва через відрядження адвоката Юрія Сухова;
+   клопотання про повний відеозапис обшуку; 1466 співробітників СБУ
+   (прокурор) → SC-211 | 28.11.2026
+
+3. https://meeting.rada.gov.ua/work/vote/vot-36331_skl9
+   інструмент: browsermcp (Chrome) | результат: 200 OK — поіменне голосування
+   24.11.2026 14:15, «Рішення прийняте ЗА 272 НЕ ГОЛОСУВАЛИ 43 ВСЬОГО 315»
+   (K13-3) | 28.11.2026
+
+4. https://www.radiosvoboda.org/a/nabu-sap-sbu-koruptsiya-rozsliduvannya-konflikt-tsk/33907105.html
+   інструмент: web_extractor fetch_page render=static → 403; повторно
+   render=browser | результат: 200 OK — 27.11.2026 16:58 UTC, інтерв'ю
+   Кривоноса в Брюсселі (перша частина 5 000 з 10 215 симв.) → SC-215 | 28.11.2026
+
+5. https://www.youtube.com/watch?v=zctD5kfeCh0
+   інструмент: yt2text (auto_subs, uk; локальний ASR D:\news\transcripts\zctD5kfeCh0\) |
+   результат: трансляція апеляційного засідання 26.11, ~1:40 → SC-213 (ДОСТУПНЕ) | 28.11.2026
+
+6. https://youtu.be/GMCM6N-XBgs
+   інструмент: yt2text (auto_subs, uk; локальний ASR D:\news\transcripts\GMCM6N-XBgs\) |
+   результат: «Є питання» (Трегуб) 26.11.2026 → SC-214 (ДОСТУПНЕ) | 28.11.2026
+
+7. https://t.me/dmytro_lubinetzs/11811 і https://t.me/s/ministry_of_defense_ua —
+   окремий news-check розділу 07 теми tck_viiskovi_vykradennia (28.11), до теми
+   karfahen не входить; для 7.14 новинний пошук 26–28.11 за «Дука», «апеляція»,
+   «ВАКС» дав лише джерела 1–2 (WebSearch, 28.11.2026)

@@ -1,0 +1,52 @@
+# url_check_raw.txt — перевірка URL карток source_cards_01.md
+# Дата перевірки: 25.11.2026. Researcher.
+# Інструменти: web_extractor check_urls (кеш сесії 25.11.2026, render auto); зміст — curl (браузерний UA) / curl embed для t.me / curl /print для zakon.rada.gov.ua.
+# Формат: URL | check_urls | HTTP | дата публікації (за сторінкою) | чим звірено зміст | картки
+# Підсумок check_urls: 42 URL, 35 ok, 7 blocked (403: censor.net — 1, zakon.rada.gov.ua — 6). Усі 7 «blocked» відкрито іншим інструментом, зміст звірено. 404 немає.
+# t.me: check_urls повертає лише заглушку (thin, 180–182 симв.); текст і datetime постів звірено через t.me/<канал>/<id>?embed=1 (curl).
+
+https://t.me/truexanewsua/149274 | ok (thin) | 200 | 2026-11-21T19:27Z | curl embed | SC-01
+https://t.me/truexanewsua/146169 | ok (thin) | 200 | 2026-10-12 | curl embed | SC-02
+https://t.me/getmantsevdanil/13634 | ok (thin) | 200 | 2026-11-19T11:42Z | curl embed; відео звірено з ASR hRU2BOrZYUE | SC-03, SC-04
+https://t.me/getmantsevdanil/13635 | ok (thin) | 200 | 2026-11-19T14:02Z | curl embed | SC-09
+https://t.me/getmantsevdanil/13630 | ok (thin) | 200 | 2026-11-19 | curl embed | SC-14
+https://t.me/getmantsevdanil/13637 | ok (thin) | 200 | 2026-11-19 | curl embed | SC-22
+https://t.me/getmantsevdanil/13603 | ok (thin) | 200 | 2026-11-16 | curl embed | SC-23
+https://t.me/getmantsevdanil/13629 | ok (thin) | 200 | 2026-11-19 | curl embed | SC-36
+https://t.me/getmantsevdanil/13631 | ok (thin) | 200 | 2026-11-19 | curl embed | SC-38
+https://t.me/getmantsevdanil/13633 | ok (thin) | 200 | 2026-11-19 | curl embed | SC-40
+https://www.youtube.com/watch?v=hRU2BOrZYUE | ok (thin) | 200 | live 2026-11-19 08:11–11:00Z | curl ytInitialPlayerResponse (метадані); yt2text ASR -> D:\news\transcripts\hRU2BOrZYUE\transcript.md | SC-04, SC-08, SC-10–13, SC-24, SC-25, SC-29, SC-30, SC-39
+https://zakon.rada.gov.ua/laws/show/4850-IX | blocked | 403 | 09.04.2026 | curl /print (повний текст) | SC-05, SC-06
+https://zakon.rada.gov.ua/laws/show/2755-17 | ok | 200 | чинна редакція | curl /print, пошук пп. 136.4.2, 164.2.8 | SC-27, SC-28
+https://zakon.rada.gov.ua/laws/show/821-2025-%D1%80 | blocked | 403 | 06.08.2025 | curl /print | SC-41
+https://zakon.rada.gov.ua/laws/show/973-2026-%D1%80 | blocked | 403 | 25.09.2026 | curl /print (+972-2026-р) | SC-43
+https://zakon.rada.gov.ua/laws/show/842-2026-%D1%80 | blocked | 403 | 26.08.2026 | curl /print | SC-45
+https://zakon.rada.gov.ua/laws/show/848-2026-%D1%80 | blocked | 403 | 26.08.2026 | curl /print | SC-46
+https://zakon.rada.gov.ua/laws/show/1133-2026-%D0%BF | blocked | 403 | 17.09.2026 | curl /print | SC-47
+https://reyestr.court.gov.ua/Review/128924831 | ok | 200 | рішення 14.07.2025 | curl, textarea#txtdepository | SC-26
+https://epravda.com.ua/biznes/rada-shvalila-stvorennya-timchasovoji-slidchoji-komisiji-z-ekonomichnoji-bezpeki-820251/ | ok | 200 | 2026-04-09 | curl | SC-07
+https://www.kantar.com/ua/inspiration/life-sciences/assessment-of-illegal-gambling-in-ukraine | ok | 200 | без дати | curl | SC-15
+https://epravda.com.ua/biznes/polovinu-vitrat-na-azartni-igri-v-ukrajini-otrimuye-nelegalniy-biznes-doslidzhennya-826608/ | ok | 200 | 2026-10-15 | curl | SC-16
+https://epravda.com.ua/experts/yak-zberegti-legalniy-gralniy-rinok-i-povernuti-derzhavi-milyardi-826379/ | ok | 200 | 2026-10-09 | curl | SC-17, SC-18
+https://interfax.com.ua/news/general/1138878.html | ok | 200 | 2026-01-23 | curl | SC-19
+https://censor.net/biz/news/3565036/podatkovi-nadhodjennya-vid-gralnogo-biznesu-vpaly | blocked | 403 | 2025-07-24 | web_extractor find_in_page (ok) | SC-20
+https://www.finclub.net/news/biudzhet-shchoroku-vtrachaie-20-mlrd-hrn-cherez-podatkovi-skhemy-v-hralnomu-biznesi.html | ok | 200 | 2025-09-09 | curl | SC-21
+https://podrobnosti.ua/2522600-maksim-sgalov-mozhe-postati-pered-ukranskim-pravosuddjam-parlamentar-zaklikali-beb-aktivzuvati-rozslduvannja-po-nelegalnomu-gemblngu-2.html | ok | 200 | 2026-11-19 | curl | SC-31
+https://www.unian.ua/economics/other/popri-zbilshennya-finansuvannya-efektivnist-roboti-beb-pogirshuyetsya-13388994.html | ok | 200 | 2026-05-21 | curl | SC-32
+https://www.ugame.in.ua/analytics/beb-vidkryla-kilka-kryminalnyh-sprav-na-kompaniyi-zi-sfery-gralnogo-biznesu/ | ok | 200 | 2025-10-13 | curl | SC-33
+https://www.ukrinform.ua/rubric-society/4116078-v-ukraini-vikrili-merezu-nelegalnih-onlajnkazino-aka-vivela-v-ofsori-5-milardiv.html | ok | 200 | 2026-04-24 | curl | SC-34
+https://dev.ua/news/playcity-sites-1795180523 | ok | 200 | 2026-11-20 | curl | SC-35
+https://finance.obozrevatel.com/ukr/section-gaming-news/news-hetmantsev-vzyavsya-za-vbet-i-zhadav-pro-skhemy-media-hovoryat-pro-zvyazok-kazyno-z-hrantsom-20-11-2026.html | ok | 200 | 2026-11-20 | curl | SC-37
+https://esbu.gov.ua/en/persons/buzdyhan-pavlo | ok | 200 | без дати | curl | SC-42
+https://forbes.ua/news/persa-zastupnicia-golovi-dps-lesia-karnaux-napisala-zaiavu-pro-zvilnennia-17092026-42139 | ok | 200 | 2026-09-17 | curl | SC-44
+https://interfax.com.ua/news/general/1147759.html | ok | 200 | 2026-02-26 | curl | SC-48
+https://forbes.ua/company/15-25-mln-za-trukhu-naybilsha-merezha-telegram-kanaliv-mogla-otrimati-novogo-vlasnika-shcho-vidomo-16062026-39650 | ok | 200 | 2026-06-16 | curl (check_urls: 1110 симв., частина під paywall/лендингом) | SC-49
+https://detector.media/infospace/article/250531/2026-06-16-sternenko-zayavyv-shcho-vlasnykom-trukhy-stav-pidpryiemets-udyanskyy-lavrynenko-zaperechuie-prodazh-merezhi/ | ok | 200 | 2026-06-16 | curl | SC-50
+https://forbes.ua/news/telegram-kanal-trukha-oshtrafuvali-na-48-mln-grn-za-nelegalnu-reklamu-kazino-25072025-31559 | ok | 200 | 2025-07-25 | curl | SC-51
+https://forbes.ua/news/playcity-ostrafuvalo-vlasnika-saitu-tribuna-na-52-mln-grn-za-reklamu-nelegalnix-azartnix-igor-26102026-43260 | ok | 200 | 2026-10-26 | curl | SC-52
+https://www.kyivpost.com/uk/amp/post/80694 | ok | 200 | 2026-07-20 | curl | SC-53
+https://lb.ua/economics/2026/04/22/734135_playcity_anulyuvalo_litsenziyu.html | ok | 200 | 2026-04-22 | curl | SC-54
+https://minfin.com.ua/ua/2026/11/23/186257383/ | ok | 200 | 2026-11-23 | curl | SC-55
+
+# Додано після check_urls
+https://reyestr.court.gov.ua/Review/136683313 | не перевірялося check_urls | 200 (curl) | рішення 19.05.2026 | curl, textarea#txtdepository; локальна копія D:\tmp\hr_research\vs136683313.txt | SC-56

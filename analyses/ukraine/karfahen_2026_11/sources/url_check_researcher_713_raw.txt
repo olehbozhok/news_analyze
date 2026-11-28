@@ -1,0 +1,65 @@
+Журнал перевірки URL — Researcher, доповнення 7.13 до 01_karfahen.md
+Дата: 25.11.2026 (сесія ~19:00–19:40 UTC)
+Інструменти:
+  WX-B  = mcp__web_extractor (fetch_page / find_in_page, render=browser)
+  WX-S  = mcp__web_extractor (render=static)
+  BMCP  = mcp__browsermcp__browser (керує Chrome користувача; t.me/s, itd.rada.gov.ua, YouTube)
+  CURL  = curl з bash (лише мета-теги og:description / embed Telegram)
+  WS    = WebSearch (лише пошук наводок; цитати з видачі не брались)
+  WF    = WebFetch (запасний)
+Примітка: інструментів chrome_* у сесії немає; замість них використано BMCP (той самий Chrome користувача).
+Примітка 2: браузер BMCP спільний з іншими агентами — двічі вкладка була перехоплена (Google-пошук і t.me/s/dmytro_lubinetzs від іншого агента); дані, отримані з перехопленої вкладки, відкинуто й перезібрано в окремій вкладці.
+Примітка 3: fetch_page у цій сесії повертав лише метадані без тексту тіла; повний текст читано через find_in_page (широкий контекст) або BMCP get text.
+
+URL | інструмент | результат | дата/час публікації (за сторінкою)
+---
+https://t.me/sap_gov_ua/4567?embed=1&mode=tme | BMCP | 200, текст поста прочитано повністю (відео 3:07) | 24.11.2026 09:07 (Київ)
+https://t.me/s/sap_gov_ua?before=4580 ; ?before=4562 | BMCP (eval data-post/datetime) | 200, перелік постів 23–25.11; пост про запобіжний захід посадовцю ДЗНД не знайдено | —
+https://t.me/s/nab_ukraine/4300 ; https://t.me/nab_ukraine/4300?embed=1&mode=tme | BMCP | 200, пост медійний: «Please open Telegram to view this post»; 255K переглядів | 24.11.2026 09:05 (Київ; datetime 07:05:03Z)
+https://t.me/nab_ukraine/4300 | CURL (og:description) | 200, підпис: «Фігуранти справ НАБУ та САП часто базують…» + «Топ 5 важливих фактів…👇 #НАБУ_пояснює»; слайди-зображення в веб-прев'ю недоступні (og:image — логотип) | —
+https://t.me/s/nab_ukraine | BMCP | 200, перелік постів 18–24.11; останній пост — 4301 (24.11 10:00) | —
+https://t.me/s/nabu_ukraine | WX-B / BMCP | редирект на t.me/nabu_ukraine (контакт, не канал НАБУ) — НЕ використовувати; правильний канал nab_ukraine | —
+https://nabu.gov.ua/news/ | WX-B | 200, перелік: 24.11 — лише «Полтава» і «ексвіцепрем'єр»; окремої новини про Дуку на сайті немає | —
+https://nabu.gov.ua/news/zlyv-tayemnytci-slidstva-ta-prodazh-zakrytykh-danykh-pidozra-posadovtciu-sbu-foto/ | WX-B find_in_page | 200, повний текст (2646 симв.) звірено | 20.11.2026 (дата — за TG-дублем 09:30)
+https://t.me/s/nab_ukraine/4300 (список, пост 20.11 09:30 «Злив таємниці слідства…») | BMCP | 200 | 20.11.2026 09:30
+https://www.youtube.com/@NABUofficial/videos | BMCP | 200, знайдено «Карфаген 2: фрагмент з обшуку у генерала СБУ» (3:20) | —
+https://www.youtube.com/watch?v=cwQTRqCwcfI | WX-B (meta) ; WF | 200, title + published_at 2026-11-24T05:30:42-08:00 (=15:30 Київ); опис не отримано; відео не переглядалось | 24.11.2026
+https://www.facebook.com/nabu.gov.ua | BMCP | 200, без логіну — лише пост 24.11 17:13 про суддю; поста про Дуку не видно | —
+https://www.slovoidilo.ua/2026/11/24/novyna/polityka/operacziya-karfahen-2-nabu-sap-opublikuvaly-video-obshuku-budynku-henerala-sbu | WX-B find_in_page | 200 | 24.11.2026 10:58
+https://suspilne.media/1456714-nabu-ta-sap-opriludnili-video-obsuku-v-generala-sbu-u-spravi-karfagen-2/ | WX-B find_in_page | 200; «хвилин» — 0 збігів | 24.11.2026 09:56
+https://tsn.ua/ukrayina/ia-budu-striliaty-nabu-vyklalo-video-obshuku-v-henerala-sbu-duky-i-rozkrylo-5-vazlyvykh-faktiv-3225107.html | WX-B (timeout) → WX-S find_in_page | 200 | 24.11.2026 12:00
+https://gordonua.com/ukr/section-politics/news-ne-durit-nabu-pokazalo-yak-pratsivnyk-byuro-namahavsya-perelizty-parkan-budynku-duky-24-11-2026.html | WX-B find_in_page | 200 | 24.11.2026 10:06 UTC (12:06 Київ)
+https://nv.ua/ukr/ukraine/politics/duka-zayaviv-pro-porushennya-pid-chas-obshuku-nabu-antikorupciyni-organi-oprilyudnili-video-50662153.html | WX-B find_in_page | 200; «хвилин» — 0 збігів | 24.11.2026 16:25
+https://t.me/s/serhiyduka | WX-B (без тексту) → BMCP get text + eval data-post | 200, пости 7, 10, 13, 14, 16, 17, 18, 19, 26, 30, 31 | 20–25.11.2026
+https://www.facebook.com/story.php?story_fbid=122109364509549514&id=61596485433632 (FB Дуки 23.11, посилання NV) | не відкривався | — | —
+https://t.me/s/oleksiihoncharenko?before=58020 ; ?before=58040 ; ?before=58045 | BMCP (eval) | 200, пости 57999–58055 | 23–25.11.2026
+https://t.me/oleksiihoncharenko/58030 ; /58022 ; /58027 ; /58021 ?embed=1 | CURL | 200, тексти обрізані («…», медіапост) — повний текст 58030 не отримано | —
+https://www.youtube.com/watch?v=D_ClY4mOMLE | WX-B (meta) | 200, title «🔥ЭТИ ВИДЕО ПЕРЕДАЛИ НА ФЛЕШКЕ!…», published 2026-11-23T09:25:05-08:00 (=19:25 Київ); відео не переглядалось | 23.11.2026
+https://itd.rada.gov.ua/billinfo (пошук №16220, «Дорівнює») → https://itd.rada.gov.ua/billinfo/Bills/Card/71558 | BMCP | 200, картка + вкладка «Результати голосування» (iframe) | реєстр. 09.11.2026
+https://itd.rada.gov.ua/billInfo/Bills/searchResults?BillSearchModel.searchNumber=16220 | BMCP | 405 (прямий GET не підтримується) | —
+https://itd.rada.gov.ua/billinfo/Bills/pubFile/3751599 (пояснювальна записка) | WX-S | 200, «thin» (734 симв., вміст файлу не витягнуто) | —
+https://meeting.rada.gov.ua/work/vote/vot-36330_skl9 | WX-B find_in_page | 200, «Всього вибрано За 287 Проти 0 Утрималися 0 Не голосували 29 Відсутні 76» | 24.11.2026 14:14
+https://w1.c1.rada.gov.ua/pls/zweb2/webproc2_5_1_J?ses=10011&num_s=2&num=16220 | WX-B | DNS-помилка (хост не резолвиться) | —
+https://zn.ua/ukr/anticorruption/rada-zrobila-krok-do-vidnovlennja-deklaruvannja-dlja-spivrobitnikiv-sbu-j-ne-lishe.html | WX-B find_in_page | 200 | 24.11.2026 14:41
+https://censor.net/ua/news/4034844/kerivnyk-aparatu-sbu-holovash-perekonuie-nardepiv-ne-holosuvaty-za-vidkryttia-deklaratsii | WX-B find_in_page | 200 | 20.11.2026 20:46
+https://thepage.ua/ua/news/zakonoproyekt-16220-pro-deklaraciyi-sbu-2026-rishennya-komitetu | WX-B find_in_page | 200 (лише наводка; картка — за hromadske) | 24.11.2026 12:36
+https://hromadske.ua/ukrayina/274900-deklaruvannia-pratsivnykiv-sbu-ta-rozvidky-antykoruptsiynyy-komitet-syohodni-rozhliane-zakonoproyekt | WX-B find_in_page | 200 | 24.11.2026 10:26, доповнено 11:20
+https://t.me/s/SBUkr?q=Головаш | WX-B find_in_page | 200, 1 збіг — старий пост (Баканов представив Головаша очільником ГУ СБУ в Києві); реакції на тезу Кривоноса немає | —
+https://t.me/s/SBUkr?q=декларац | WX-B find_in_page | 200, «thin», 0 збігів (контрольний запит не валідує метод — пошук Telegram-прев'ю ненадійний) | —
+https://zn.ua/ukr/POLITICS/zapisi-kravchenka-dbr-ne-znajshlo-dokumentiv-jaki-pidtverdzhujut-provedennja-nehlasnikh-slidchikh-dij.html | WX-B find_in_page | 200 | 24.11.2026 09:30
+https://www.pravda.com.ua/news/2026/11/24/8064385/ | WX-B find_in_page | 200 | 24.11.2026 13:24
+https://dbr.gov.ua/news | WX-B | 200, перша сторінка — жодної новини про відповідь ZN.UA чи затримання «заявників» | —
+https://www.pravda.com.ua/news/date_24112026/ | WX-B 403 → WX-S 200 ; CURL (перелік посилань) | 200 | —
+https://www.pravda.com.ua/news/2026/11/24/8064500/ | WX-S find_in_page | 200 | 24.11.2026 21:46
+https://www.pravda.com.ua/news/2026/11/24/8064505/ | WX-S find_in_page | 200 | 24.11.2026 22:52
+https://epravda.com.ua/power/groshi-v-konvertah-nardepam-mogli-yti-z-kol-centriv-sap-828001 | WX-S find_in_page | 200 | 24.11.2026 21:20
+https://www.radiosvoboda.org/a/news-karfahen-tsk/33904040.html | WX-B find_in_page | 200 | 23.11.2026 11:18 UTC (13:18 Київ)
+https://glavcom.ua/country/politics/sprava-karfahen-nardep-zajaviv-pro-tisk-na-chleniv-timchasovoji-slidchoji-komisiji-1157874.html | WX-B find_in_page | 200 | 25.11.2026 09:43
+https://t.me/s/hcacofficial ; ?before=7407 | BMCP (eval) | 200, пости 7387–7426 (19–25.11); жодного про запобіжний захід посадовцю ДЗНД | —
+https://slovoidilo.ua/2026/09/04/novyna/polityka/nabu-provelo-novi-obshuky-spravi-pro-mozhlyvi-xabari-posadovcyam-sbu | WX-B find_in_page | 200 | 04.09.2026 09:50
+https://unn.ua/en/news/they-came-like-buryats-sbu-general-duka-stated-that-nabu-detectives-tried-to-enter-his-house-by-climbing-over-the-fence | WX-B find_in_page | 200 (англомовна версія УНН; українську не знайдено) | 18.11.2026 16:04
+https://antikor.info/articles/876209-_ne_v_kurse_general_sbu_duka_5_let_arenduet_dom_u_rodstvennitsy_heny_i_ne_znaet_stoimosti_arendy | WX-B find_in_page | 200 | 18.11.2026 21:53 (+03:00 за json-ld)
+https://www.instagram.com/reel/Df45ZN3odKL/ (МЕЖА, джерело Antikor) | не відкривався | — | —
+
+Наводки WebSearch, не відкриті (не використовуються в картках):
+https://my.ua/uk/news/cluster/2026-11-24-... ; https://www.rbc.ua/rus/news/obshuki-generala-sbu-duki-nabu-pokazalo-video-1795508694.html ; https://1news.com.ua/... ; https://ua.news/ua/ukraine/nabu-opriliudnilo-video-obshuku-v-budinku-generala-sbu-sergiia-duki ; https://racurs.ua/... ; https://www.obozrevatel.com/... ; https://news.d.ua/... ; https://kurs.com.ua/... ; https://espreso.tv/suspilstvo-dbr-ne-viyavilo-... ; https://zmina.info/news/dbr-ne-vyyavylo-... ; https://24tv.ua/zapisi-kravchenka-dbr-... ; https://lb.ua/news/2026/11/24/783500_vidlunnya_karfagena_rada_zrobila.html ; https://nv.ua/ukr/ukraine/politics/kerivnictvo-sbu-namagayetsya-perekonati-radu-ne-vidkrivati-deklaraciji-pracivnikiv-50661154.html ; https://espreso.tv/suspilstvo-golova-antikoruptsiynogo-tsentru-mezha-boguslavets-... ; https://vgoru.org/novini/kotedz-de-nabu-zatrimalo-posadovcia-sbu-nalezit-urodzenci-xersonshhini

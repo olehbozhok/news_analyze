@@ -2,8 +2,8 @@
 
 **Країна:** ukraine
 **Період / горизонт:** 2025–2026 (контекст з 2022); фокус — листопад 2026
-**Станом на:** 19.11.2026
-**Статус:** ГОТОВО (Verifier: PASS WITH CORRECTIONS 19.11.2026, 6 MINOR V-1–V-6 → виправлено Editor → targeted re-check PASS WITH CORRECTIONS 19.11.2026 (2 MINOR R-1–R-2, сусідні артефакти) → виправлено Editor 19.11.2026; за висновком re-check — ГОТОВО без нового повного звіту)
+**Станом на:** 19.11.2026 (документ 01); 28.11.2026 (документ 02)
+**Статус:** ГОТОВО (01: 25.11.2026 виправлено ім'я депутата «Богдан» → «Данило Гетманцев», P-1 — targeted re-check 28.11.2026 PASS без знахідок. 02: 28.11.2026 Verifier PASS WITH CORRECTIONS (8 MINOR T2-1…T2-8) → Editor вніс виправлення, додав SC-12/SC-13 і картку персони Фонарюка → targeted re-check T2 28.11.2026 PASS WITH CORRECTIONS, RT-1 MINOR (статусний рядок T2-7) виправлено). Попередньо — ГОТОВО (Verifier: PASS WITH CORRECTIONS 19.11.2026, 6 MINOR V-1–V-6 → виправлено Editor → targeted re-check PASS WITH CORRECTIONS 19.11.2026 (2 MINOR R-1–R-2, сусідні артефакти) → виправлено Editor 19.11.2026; за висновком re-check — ГОТОВО без нового повного звіту)
 
 Регламент — кореневий [`AGENTS.md`](../../../AGENTS.md). Тема створена з копії [`_templates/`](../../../_templates/README.md) 19.11.2026.
 
@@ -25,15 +25,21 @@
 | Файл | Зміст | Статус |
 |---|---|---|
 | [`scope_contract.md`](scope_contract.md) | Scope contract (AGENTS.md, 6.1) | ГОТОВО |
-| [`01_hettantsev_nikolov_cpk.md`](01_hettantsev_nikolov_cpk.md) | Кейс Гетманцев — Ніколов/ЦПК | ГОТОВО (повний цикл 19.11.2026: Verifier PASS WITH CORRECTIONS → Editor → re-check PASS WITH CORRECTIONS → Editor R-1–R-2) |
+| [`scope_contract_02.md`](scope_contract_02.md) | Scope contract документа 02 (тиск на НАБУ і САП, листопад 2026) | ГОТОВО |
+| [`01_hettantsev_nikolov_cpk.md`](01_hettantsev_nikolov_cpk.md) | Кейс Гетманцев — Ніколов/ЦПК | ГОТОВО (повний цикл 19.11.2026: Verifier PASS WITH CORRECTIONS → Editor → re-check PASS WITH CORRECTIONS → Editor R-1–R-2; P-1 — виправлення імені Данило Гетманцев 25.11.2026 (git mv bohdan_hettantsev → danylo_hetmantsev), targeted re-check 28.11.2026 — PASS без знахідок) |
+| [`02_tysk_nabu_sap_2026_11.md`](02_tysk_nabu_sap_2026_11.md) | Тиск на НАБУ і САП у листопаді 2026: заяви Кривоноса і Клименка, справа Тєбєкіна (скасування підозри 25.11), рамка «атаки» (Малюк/Дука — позиції, ЦПК — версія, Трегуб — оцінка), КС-подання 46 нардепів (ст. 209) | ГОТОВО (28.11.2026: повний цикл — Verifier PASS WITH CORRECTIONS — 8 MINOR T2-1…T2-8 → Editor вніс усі → targeted re-check T2 PASS WITH CORRECTIONS, RT-1 виправлено; картки SC-01…SC-13; персони Тєбєкін, Фонарюк) |
 | [`sources/README.md`](sources/README.md) | Індекс sources | ГОТОВО |
 | [`sources/agent_researcher_raw.md`](sources/agent_researcher_raw.md) | Сирі нотатки Researcher (19.11.2026) | ГОТОВО |
 | [`sources/research_brief_hettantsev_nikolov.md`](sources/research_brief_hettantsev_nikolov.md) | Research brief | ГОТОВО |
 | [`sources/source_cards_01.md`](sources/source_cards_01.md) | Source cards SC-01…SC-18 (SC-14 оновлено, SC-18 додано Editor 19.11.2026) | ГОТОВО |
+| [`sources/source_cards_02.md`](sources/source_cards_02.md) | Source cards документа 02: SC-01…SC-13 (SC-12/SC-13 додано Editor 28.11.2026 за знахідкою Verifier T2-7) | ГОТОВО (SC-01…SC-11 звірено Verifier 28.11; SC-12/SC-13 — Editor, у re-check) |
+| [`sources/url_check_writer_02_raw.txt`](sources/url_check_writer_02_raw.txt) | Журнал URL Writer документа 02 (28.11.2026; блокування antikor і fakty зафіксовані) | ГОТОВО |
+| [`sources/url_check_verifier_02_raw.txt`](sources/url_check_verifier_02_raw.txt) | Журнал URL Verifier документа 02 (28.11.2026; 17 записів, включно з повторним ЄДРСР-пошуком) | ГОТОВО |
 | [`sources/url_check_raw.txt`](sources/url_check_raw.txt) | Журнал URL Researcher | ГОТОВО |
 | [`sources/url_check_verifier_raw.txt`](sources/url_check_verifier_raw.txt) | Журнал URL Verifier (19.11.2026) | ГОТОВО |
 | [`sources/url_check_editor_raw.txt`](sources/url_check_editor_raw.txt) | Журнал URL Editor (19.11.2026) | ГОТОВО |
 | [`sources/verification_01_hettantsev_nikolov_cpk.md`](sources/verification_01_hettantsev_nikolov_cpk.md) | Звіт Verifier: PASS WITH CORRECTIONS (6 MINOR); таблиця виправлень заповнена Editor 19.11.2026 | ГОТОВО |
+| [`sources/verification_02_tysk_nabu_sap.md`](sources/verification_02_tysk_nabu_sap.md) | Звіт Verifier документа 02: PASS WITH CORRECTIONS (8 MINOR T2-1…T2-8); таблиця виправлень заповнена Editor 28.11.2026 | ГОТОВО |
 
 ## Актуальність даних (vintage)
 

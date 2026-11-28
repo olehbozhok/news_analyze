@@ -1,0 +1,38 @@
+Журнал перевірки URL — Researcher, розділ 07, епізод 5 (тема tck_viiskovi_vykradennia)
+Дата: 25.11.2026
+Примітка: інструменти chrome_* у сесії відсутні. Chrome користувача — через browsermcp
+(mcp__browsermcp__browser). web_extractor = mcp__web_extractor__* (find_in_page / fetch_page / check_urls).
+
+URL | інструмент | результат | картка
+https://www.dw.com/uk/ombudsman-lubinec-pro-mobilizaciu-ta-obmin-polonenimi/a-80002701 | browsermcp (goto dw.com/uk/a-80002701 → редирект) + web_extractor find_in_page + check_urls static | 200, текст прочитано у фрагменті цитати, дата 21.11.2026 10:15Z; «Не може такого бути» 0, «військовий обов» 0 | SC-34, SC-36, SC-37, SC-38
+https://p.dw.com/p/5PgM9 | не відкривався (коротке посилання з тексту сторінки) | — | SC-34
+https://uazmi.org/news/post/d6e7a85b948ee4092352d3873eb48789 | web_extractor find_in_page + browsermcp | 200, передрук DW; посилання на dw.com a-80002701 | SC-34 (caveat)
+https://www.youtube.com/@DWUkrainian/search?query=Лубінець | browsermcp | ok, знайдено 7Lu-qm1FgjA | SC-35
+https://www.youtube.com/watch?v=7Lu-qm1FgjA | browsermcp (uploadDate meta) + check_urls static (200) + yt2text auto_subs і whisper | ok, 2026-11-20T09:00:09-08:00, 1615 c | SC-35, SC-36
+https://t.me/s/dmytro_lubinetzs?q=балаклавами | browsermcp | 9 повідомлень (контроль методу) | SC-46, SC-42
+https://t.me/s/dmytro_lubinetzs?q=шеврони | browsermcp | лише 2022–2025, нерелевантні | raw R-1
+https://t.me/s/dmytro_lubinetzs?q="Не може такого бути" | browsermcp | 0 | raw R-1
+https://t.me/s/dmytro_lubinetzs (+ ?before=13155, 13125, 13082, 13060) | browsermcp | стрічка 10–25.11.2026 переглянута | raw R-1
+https://t.me/dmytro_lubinetzs/13055 | browsermcp (embed + стрічка) + check_urls static 200 | текст прочитано, 2026-11-11T21:46:20Z | SC-39
+https://t.me/dmytro_lubinetzs/13080 | browsermcp (embed + стрічка) + check_urls static 200 | текст прочитано, 2026-11-14T12:41:22Z | SC-41
+https://t.me/dmytro_lubinetzs/13093 | browsermcp (embed) + check_urls static 200 | текст прочитано повністю, 2026-11-17T13:08:26Z | SC-40
+https://t.me/dmytro_lubinetzs/11624 | browsermcp (видача пошуку каналу) | початок тексту збігається з УП 09.05 | SC-42
+https://t.me/dmytro_lubinetzs/13041 | browsermcp (стрічка, лише перші 160 симв.) | 2026-11-10T09:39:29Z | raw R-1
+https://t.me/dmytro_lubinetzs/13174 | browsermcp (стрічка, лише початок) | 2026-11-25T15:59Z | raw R-1
+https://mobilizatsiya.novyny.live/lubinets-ttsk-ne-maiut-prava-nositi-balaklavi-i-trimati-liudei-v-zaruchnikakh-353932.html | web_extractor find_in_page | 200, 12.11.2026 04:30 | SC-39 (caveat)
+https://zavtra.com.ua/2026/11/12/lubinets-zayavyv-shho-ttsk-ne-mozhna-nosyty-balaklavy-ta-utrymuvaty-lyudej/ | web_extractor find_in_page | 200, 12.11.2026 | SC-39 (caveat)
+https://www.obozrevatel.com/ukr/section-novosti-obschestvo/news-bez-balaklav-z-uvimknenymy-bodikameramy-y-u-prysutnosti-politsiyi-ombudsmen-nahadav-yak-maye-vidbuvatysya-mobilizatsiya-12-11-2026.html | web_extractor find_in_page | 200; «звернен» 0 | raw R-6
+https://www.pravda.com.ua/news/2026/05/09/8033978/ | web_extractor find_in_page + check_urls static 200 | 09.05.2026 17:32 | SC-42
+https://www.facebook.com/reel/1719289732819802 | не відкривався | — | SC-42 (caveat)
+https://www.radiosvoboda.org/a/lubinets-poloneni-tck-mobilizaciya/33777404.html | web_extractor find_in_page (render=browser) ok; check_urls static 403 | ЗАБЛОКОВАНЕ для static, відкрито browser-рендером, 13.06.2026 | SC-43
+https://zakon.rada.gov.ua/laws/show/560-2024-%D0%BF/print | web_extractor static 403; browsermcp ok | повний текст 225 242 симв. | SC-44
+https://www.unian.ua/society/mobilizaciya-v-ukrajini-istomin-poyasniv-chi-ye-balaklavi-na-pracivnikah-tck-porushennyam-13297053.html | web_extractor fetch_page + find_in_page + check_urls static 200 | 25.02.2026 | SC-47
+https://telegraf.ua/ukr/ukrayina/5934011-chomu-zatrimuyut-na-vulitsyakh-i-khto-mae-na-tse-pravo-vidverti-vidpovidi-ttsk-na-golovni-pitannya-pro-mobilizatsiyu | не відкривався (первинне інтерв'ю Істоміна) | — | SC-47
+https://novyny.live/tck-uk/ne-maiut-prava-u-ttsk-nazvali-zaboronu-dlia-predstavnikiv-grup-opovishchennia-326911.html | web_extractor fetch_page + find_in_page | 200, 18.05.2026 | SC-48
+https://novyny.live/tck-uk/lubinets-otrimano-ponad-5800-skarg-na-diyi-ttsk-za-2026-rik-348086.html | web_extractor find_in_page | 200, 07.10.2026 22:51 | SC-45
+https://www.youtube.com/live/ZC7lQhYceCM?t=10012 | не відкривався | — | SC-45 (caveat)
+https://sud.ua/uk/news/publication/364350-ttsk-bez-balaklav-i-tolko-pod-videozapis-komissiya-predlozhila-novye-pravila-mobilizatsionnykh-meropriyatiy | web_extractor find_in_page (browser) | 403 ЗАБЛОКОВАНЕ | raw R-5
+https://t.me/s/zhest_ukr ; ?q=Лубінець ; ?q=балаклавами | browsermcp | канал-обгортка; пошук 0 | SC-46
+https://www.google.com/search?q="Жесть України" t.me | browsermcp | AI-сніпет: @zhest_ukr, закриті запрошення | SC-46
+https://t.me/s/ministry_of_defense_ua?q=балаклав ; ?q=Лубінець ; ?q=ТЦК | browsermcp | 0 / останнє 2025-05-18 / останнє 2026-11-04 | SC-49
+WebSearch (без відкриття): ukrinform 4121524, focus 761653, glavcom 1155954, porady.org.ua, gordonua 01-06-2026, my.ua 2026-11-13/14, enovosty, tsn 3142298 / 3141434 / 3050708, 24tv n3038826, tribun, telegraf 5936029, znaj 542247, politeka 481197, slovoidilo 2026/06/11, kyivpost 81926, ombudsman.gov.ua 10/02/2026 | WebSearch | лише сніпети, у картки не йдуть | —

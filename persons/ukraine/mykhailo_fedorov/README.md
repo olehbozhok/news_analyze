@@ -23,6 +23,9 @@
 - [analyses/ukraine/fedorov_minoborony_2026/01_analiz_pravlinnia.md](../../../analyses/ukraine/fedorov_minoborony_2026/01_analiz_pravlinnia.md)
   Аналіз правління Михайла Федорова на посаді міністра оборони України
   - [**Михайло Федоров** (нар. 1991) — колишній віце-прем'єр та міністр цифрової трансформації (2019–2026), засновник SMM Studio, один із наймолодших членів уряду. …](../../../analyses/ukraine/fedorov_minoborony_2026/01_analiz_pravlinnia.md#контекст-призначення)
+- [analyses/ukraine/hralnyi_rynok_tsk_2026_11/01_hralnyi_rynok_tsk.md](../../../analyses/ukraine/hralnyi_rynok_tsk_2026_11/01_hralnyi_rynok_tsk.md)
+  Гральний ринок: ТСК з економічної безпеки, втрати бюджету і роль контролерів (листопад 2026)
+  - [… чні за посадами станом на листопад 2026: PlayCity не координує і не координував **Михайло Федоров** — агентство з 17.09.2026 координує Прем'єр-міністр SC-47, SC-46; ДПС очолює т.в.о. Юрій Конюшенко, а Сергій Марченко — міністр фінансів …](../../../analyses/ukraine/hralnyi_rynok_tsk_2026_11/01_hralnyi_rynok_tsk.md#1-привід-пост-трухи-від-21112026)
 - [analyses/ukraine/zelenskyi_opu_personnel_2019_2026/01_liudy_opu.md](../../../analyses/ukraine/zelenskyi_opu_personnel_2019_2026/01_liudy_opu.md)
   Люди Офісу Президента України за Зеленського: реєстр посад і періодів (20.05.2019 - 09.11.2026)
   - [| **Михайло Федоров** | Радник Президента (поза штатом) | 21.05.2019 - 06.09.2019 | № 313/2019 / № 666/2019 | SC-76, SC-88 |](../../../analyses/ukraine/zelenskyi_opu_personnel_2019_2026/01_liudy_opu.md#9-радники-президента-публічні-укази)

@@ -29,3 +29,6 @@
 - [analyses/ukraine/zakhyst_krytychnoi_infrastruktury_2026_11/01_zakhyst_enerhetyky_rozkradannia.md](../../../analyses/ukraine/zakhyst_krytychnoi_infrastruktury_2026_11/01_zakhyst_enerhetyky_rozkradannia.md)
   Захист енергетики: скандал довкола витрат на Київщині — обшуки, договори, конфлікт підрядників
   - [| **Кравченко** , директор департаменту, свідчення на ТСК (за переказом Забуранної) | «отримав пряму вказівку від пана Олійника віддати їм ці договори» | по …](../../../analyses/ukraine/zakhyst_krytychnoi_infrastruktury_2026_11/01_zakhyst_enerhetyky_rozkradannia.md#105-позиції-сторін-конфлікту-1213112026)
+- [persons/ukraine/valerii_kravchenko/README.md](../valerii_kravchenko/README.md)
+  Валерій Кравченко
+  - [… ірено. Не плутати з Русланом Кравченком (Руслан Кравченко) і Олегом Кравченком ( **Олег Кравченко** ) — інші особи.](../valerii_kravchenko/README.md#хто-це)
